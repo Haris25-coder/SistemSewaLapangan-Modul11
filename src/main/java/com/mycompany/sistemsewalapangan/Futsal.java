@@ -8,18 +8,13 @@ public class Futsal extends Lapangan
 
     public Futsal(String namaPenyewa, String tanggal,
                   int durasi, String ukuranLapangan) {
+
         super(namaPenyewa, tanggal, durasi);
         this.ukuranLapangan = ukuranLapangan;
     }
 
     public String getUkuranLapangan() {
         return ukuranLapangan;
-    }
-
-    public void setUkuranLapangan(String ukuranLapangan) {
-        if (ukuranLapangan != null && !ukuranLapangan.isEmpty()) {
-            this.ukuranLapangan = ukuranLapangan;
-        }
     }
 
     @Override
@@ -41,10 +36,7 @@ public class Futsal extends Lapangan
 
     @Override
     public void prosesPemesanan() {
-        System.out.println(
-                "Pemesanan Futsal diproses untuk "
-                + getNamaPenyewa()
-        );
+        System.out.println("Pemesanan Futsal berhasil diproses.");
     }
 
     @Override
