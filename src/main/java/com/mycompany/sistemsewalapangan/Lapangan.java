@@ -1,7 +1,11 @@
 
 package com.mycompany.sistemsewalapangan;
 
-public abstract class Lapangan {
+import java.io.Serializable;
+
+public abstract class Lapangan implements Serializable {
+
+    private static final long serialVersionUID = 1L;
 
     private String namaPenyewa;
     private String tanggal;

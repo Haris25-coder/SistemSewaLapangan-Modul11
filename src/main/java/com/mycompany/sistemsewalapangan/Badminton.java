@@ -1,30 +1,33 @@
+
 package com.mycompany.sistemsewalapangan;
 
 public class Badminton extends Lapangan implements DapatDiPesan {
 
-    private String jenisLapangan;
+    private static final long serialVersionUID = 1L;
+
+    private String tipeLapangan;
 
     public Badminton(String namaPenyewa, String tanggal,
-                     int durasi, String jenisLapangan) {
+                     int durasi, String tipeLapangan) {
 
         super(namaPenyewa, tanggal, durasi);
-        this.jenisLapangan = jenisLapangan;
+        this.tipeLapangan = tipeLapangan;
     }
 
-    public String getJenisLapangan() {
-        return jenisLapangan;
+    public String getTipeLapangan() {
+        return tipeLapangan;
     }
 
     @Override
     public void tampilkanFasilitas() {
-        System.out.println("Fasilitas Badminton: net dan shuttlecock.");
+        System.out.println("Fasilitas Badminton: net dan raket.");
     }
 
     @Override
     public void tampilkanInfo() {
         super.tampilkanInfo();
         System.out.println("Jenis   : Badminton");
-        System.out.println("Tipe    : " + jenisLapangan);
+        System.out.println("Tipe    : " + tipeLapangan);
         System.out.println("Harga   : Rp" + hitungHarga());
     }
 

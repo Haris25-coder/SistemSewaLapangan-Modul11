@@ -4,6 +4,8 @@ package com.mycompany.sistemsewalapangan;
 public class Futsal extends Lapangan
         implements DapatDiPesan, DapatDiberiDiskon {
 
+    private static final long serialVersionUID = 1L;
+
     private String ukuranLapangan;
 
     public Futsal(String namaPenyewa, String tanggal,

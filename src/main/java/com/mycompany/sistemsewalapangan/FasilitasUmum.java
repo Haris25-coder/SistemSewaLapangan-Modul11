@@ -7,13 +7,13 @@ public class FasilitasUmum {
     private String fasilitasTambahan;
 
     public FasilitasUmum() {
-        this.fasilitasLapangan = "Lampu dan tempat parkir";
-        this.fasilitasTambahan = "Ruang tunggu dan toilet";
+        fasilitasLapangan = "Lampu dan tempat parkir";
+        fasilitasTambahan = "Ruang tunggu dan toilet";
     }
 
     public void tampilkanFasilitas() {
-        System.out.println("\n=== FASILITAS SISTEM SEWA ===");
-        System.out.println("Fasilitas Lapangan : " + fasilitasLapangan);
-        System.out.println("Fasilitas Tambahan : " + fasilitasTambahan);
+        System.out.println("\n=== FASILITAS SISTEM ===");
+        System.out.println("Fasilitas lapangan : " + fasilitasLapangan);
+        System.out.println("Fasilitas tambahan : " + fasilitasTambahan);
     }
 }

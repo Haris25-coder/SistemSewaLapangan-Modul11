@@ -1,7 +1,11 @@
 
 package com.mycompany.sistemsewalapangan;
 
-public class Pelanggan {
+import java.io.Serializable;
+
+public class Pelanggan implements Serializable {
+
+    private static final long serialVersionUID = 1L;
 
     private String id;
     private String nama;
@@ -28,6 +32,6 @@ public class Pelanggan {
     public void tampilkanInfo() {
         System.out.println("ID Pelanggan : " + id);
         System.out.println("Nama         : " + nama);
-        System.out.println("No. Telepon  : " + nomorTelepon);
+        System.out.println("Nomor Telepon: " + nomorTelepon);
     }
 }

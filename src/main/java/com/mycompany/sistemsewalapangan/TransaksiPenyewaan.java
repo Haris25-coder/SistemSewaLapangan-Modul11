@@ -3,8 +3,8 @@ package com.mycompany.sistemsewalapangan;
 
 public class TransaksiPenyewaan {
 
-    public void prosesTransaksi(
-            Pelanggan pelanggan, Lapangan lapangan) {
+    public void prosesTransaksi(Pelanggan pelanggan,
+                                Lapangan lapangan) {
 
         if (pelanggan == null || lapangan == null) {
             System.out.println("Transaksi gagal!");
@@ -13,7 +13,7 @@ public class TransaksiPenyewaan {
 
         System.out.println("\n=== TRANSAKSI PENYEWAAN ===");
 
-        System.out.println("Data pelanggan:");
+        System.out.println("\nData pelanggan:");
         pelanggan.tampilkanInfo();
 
         System.out.println("\nData lapangan:");

@@ -15,6 +15,12 @@ public class SIstemSewaLapangan {
 
         int pilihan = 0;
 
+        System.out.println("================================");
+        System.out.println("    SISTEM SEWA LAPANGAN");
+        System.out.println("================================");
+
+        sistem.muatData();
+
         do {
             System.out.println("\n================================");
             System.out.println("       SISTEM SEWA LAPANGAN");
@@ -27,12 +33,15 @@ public class SIstemSewaLapangan {
             System.out.println("6. Tampilkan Fasilitas");
             System.out.println("7. Jalankan Transaksi");
             System.out.println("8. Tampilkan Fasilitas Lapangan");
-            System.out.println("9. Keluar");
+            System.out.println("9. Simpan Data Objek");
+            System.out.println("10. Muat Data Objek");
+            System.out.println("11. Tampilkan Riwayat Aktivitas");
+            System.out.println("12. Keluar");
             System.out.println("================================");
+
             System.out.print("Pilih menu: ");
 
             try {
-
                 pilihan = input.nextInt();
                 input.nextLine();
 
@@ -71,6 +80,18 @@ public class SIstemSewaLapangan {
                         break;
 
                     case 9:
+                        sistem.simpanData();
+                        break;
+
+                    case 10:
+                        sistem.muatData();
+                        break;
+
+                    case 11:
+                        sistem.bacaLog();
+                        break;
+
+                    case 12:
                         System.out.println(
                                 "Terima kasih telah menggunakan program.");
                         break;
@@ -81,11 +102,9 @@ public class SIstemSewaLapangan {
 
             } catch (InputMismatchException e) {
 
-                System.out.println(
-                        "ERROR: Input harus berupa angka!");
+                System.out.println("ERROR: Input harus berupa angka!");
 
                 input.nextLine();
-
                 pilihan = 0;
 
             } catch (DataPenyewaanException e) {
@@ -98,11 +117,10 @@ public class SIstemSewaLapangan {
                         "[FINALLY] Proses menu telah diperiksa.");
             }
 
-        } while (pilihan != 9);
+        } while (pilihan != 12);
 
         input.close();
     }
-
     public static void tambahPenyewaan()
             throws DataPenyewaanException {
 
@@ -119,6 +137,7 @@ public class SIstemSewaLapangan {
         validasi(tanggal, "Tanggal sewa");
 
         System.out.print("Durasi (jam): ");
+
         int durasi = input.nextInt();
         input.nextLine();
 
@@ -127,7 +146,7 @@ public class SIstemSewaLapangan {
                     "Durasi harus lebih dari 0!");
         }
 
-        System.out.println("1. Futsal");
+        System.out.println("\n1. Futsal");
         System.out.println("2. Badminton");
         System.out.print("Pilih jenis lapangan: ");
 
@@ -167,7 +186,6 @@ public class SIstemSewaLapangan {
         System.out.println("Jumlah lapangan: "
                 + sistem.jumlahLapangan());
     }
-
     public static void tambahPelanggan()
             throws DataPenyewaanException {
 
@@ -188,15 +206,14 @@ public class SIstemSewaLapangan {
 
         validasi(telepon, "Nomor telepon");
 
-        Pelanggan pelanggan = new Pelanggan(
-                id, nama, telepon);
+        Pelanggan pelanggan =
+                new Pelanggan(id, nama, telepon);
 
         sistem.tambahPelanggan(pelanggan);
 
         System.out.println("Jumlah pelanggan: "
                 + sistem.jumlahPelanggan());
     }
-
     public static void cariPelanggan()
             throws DataPenyewaanException {
 
@@ -207,7 +224,8 @@ public class SIstemSewaLapangan {
 
         validasi(id, "ID pelanggan");
 
-        Pelanggan pelanggan = sistem.cariPelanggan(id);
+        Pelanggan pelanggan =
+                sistem.cariPelanggan(id);
 
         System.out.println("\nData ditemukan:");
         pelanggan.tampilkanInfo();
@@ -228,12 +246,12 @@ public class SIstemSewaLapangan {
         sistem.tampilkanLapangan();
 
         System.out.print("\nPilih nomor lapangan: ");
+
         int nomor = input.nextInt();
         input.nextLine();
 
         sistem.jalankanTransaksi(id, nomor);
     }
-
     public static void validasi(String data, String keterangan)
             throws DataPenyewaanException {
 
