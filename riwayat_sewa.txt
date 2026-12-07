@@ -7,3 +7,23 @@ Transaksi berhasil: Haris - Brilian
 Serialization: data berhasil disimpan.
 Serialization: data berhasil disimpan.
 Deserialization: data berhasil dimuat.
+Deserialization: data berhasil dimuat.
+Penyewaan lapangan ditambahkan: Haris
+Serialization: data berhasil disimpan.
+Serialization: data berhasil disimpan.
+Serialization: data berhasil disimpan.
+Penyewaan lapangan ditambahkan: Haris Brilian
+Serialization: data berhasil disimpan.
+Penyewaan lapangan ditambahkan: Shandra
+Serialization: data berhasil disimpan.
+Deserialization: data berhasil dimuat.
+Deserialization: data berhasil dimuat.
+Deserialization: data berhasil dimuat.
+Deserialization: data berhasil dimuat.
+Deserialization: data berhasil dimuat.
+Deserialization: data berhasil dimuat.
+Deserialization: data berhasil dimuat.
+Serialization: data berhasil disimpan.
+Serialization: data berhasil disimpan.
+Serialization: data berhasil disimpan.
+Deserialization: data berhasil dimuat.
